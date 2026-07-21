@@ -1,0 +1,102 @@
+.inicio-autogestion {
+  width: min(100%, 1180px);
+  min-height: calc(100vh - 7rem);
+  display: grid;
+  grid-template-columns: minmax(17rem, 0.75fr) minmax(0, 1.45fr);
+  gap: 1rem;
+  margin: 0 auto;
+}
+
+.inicio-autogestion__hero,
+.inicio-autogestion__contenido {
+  border: 1px solid var(--app-border);
+  border-radius: 1rem;
+  box-shadow: var(--app-shadow);
+}
+
+.inicio-autogestion__hero {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 1rem;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  background: var(--app-green);
+  color: #fff;
+  text-align: center;
+}
+
+.inicio-autogestion__icono {
+  width: 6.5rem;
+  height: 6.5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  font-size: 4rem;
+  color: #fff;
+  text-shadow: 0.18rem 0.18rem 0 var(--app-purple);
+}
+
+.inicio-autogestion h1,
+.inicio-autogestion h2,
+.inicio-autogestion p {
+  margin: 0;
+}
+
+.inicio-autogestion h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1;
+}
+
+.inicio-autogestion__hero p {
+  max-width: 22rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.inicio-autogestion__contenido {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  padding: clamp(1rem, 3vw, 1.7rem);
+  background: var(--app-surface);
+}
+
+.inicio-autogestion__contenido header {
+  display: grid;
+  gap: 0.25rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--app-border);
+}
+
+.inicio-autogestion__contenido header span {
+  color: var(--app-green);
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.inicio-autogestion__contenido h2 {
+  font-size: clamp(1.6rem, 3vw, 2.25rem);
+}
+
+.inicio-autogestion__contenido p {
+  color: var(--app-muted);
+}
+
+.inicio-autogestion__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+@media (max-width: 860px) {
+  .inicio-autogestion {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .inicio-autogestion__grid {
+    grid-template-columns: 1fr;
+  }
+}

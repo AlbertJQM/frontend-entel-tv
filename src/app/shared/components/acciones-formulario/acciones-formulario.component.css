@@ -1,0 +1,33 @@
+.acciones {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(10rem, 1fr));
+  gap: 0.9rem;
+}
+
+.acciones button {
+  min-height: 3.25rem;
+  border: 0;
+  border-radius: 0.48rem;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.acciones__principal {
+  background: var(--app-green);
+}
+
+.acciones__principal:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.acciones__secundario {
+  background: var(--app-gray);
+}
+
+@media (max-width: 560px) {
+  .acciones {
+    grid-template-columns: 1fr;
+  }
+}

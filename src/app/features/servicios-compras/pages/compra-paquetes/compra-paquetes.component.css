@@ -1,0 +1,97 @@
+.paquetes {
+  display: grid;
+  gap: 1.2rem;
+  width: min(100%, 52rem);
+  margin: 3.8rem auto 0;
+  text-align: center;
+}
+
+.paquetes h1,
+.paquetes p {
+  margin: 0;
+}
+
+.paquetes h1,
+.paquetes header p {
+  color: var(--app-green);
+}
+
+.paquetes h1 {
+  font-size: clamp(1.75rem, 3.5vw, 2.35rem);
+}
+
+.paquetes header p {
+  font-size: 1.4rem;
+}
+
+.paquetes__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.paquete {
+  display: grid;
+  justify-items: center;
+  gap: 0.7rem;
+  padding: 1.3rem 1rem;
+  border: 1px solid var(--app-border);
+  border-radius: 0.85rem;
+  background: var(--app-surface-strong);
+}
+
+.paquete > span {
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.2rem;
+  background: var(--app-green);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.paquete strong {
+  color: var(--app-text);
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.paquete small {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.paquete div {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  border-top: 2px solid var(--app-green);
+  padding-top: 0.5rem;
+  color: var(--app-green);
+}
+
+.paquete em {
+  color: var(--app-muted);
+  font-style: normal;
+}
+
+.paquete button {
+  min-height: 2.4rem;
+  border: 0;
+  border-radius: 0.35rem;
+  background: var(--app-green);
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.paquetes__nota {
+  color: var(--app-text);
+  font-weight: 800;
+}
+
+@media (max-width: 780px) {
+  .paquetes__grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,18 @@
+<main class="shell">
+  <nav class="shell__nav">
+    <a class="shell__brand" routerLink="/autogestion">
+      <app-logo-entel-tv [compacto]="true"></app-logo-entel-tv>
+    </a>
+    <div class="shell__links">
+      <a routerLink="/autogestion" routerLinkActive="is-active">Autogestión</a>
+      <a routerLink="/servicios-compras" routerLinkActive="is-active">Servicios y compras</a>
+      <button type="button" (click)="temaService.alternar()" [attr.aria-label]="temaService.esOscuro() ? 'Tema claro' : 'Tema oscuro'">
+        {{ temaService.esOscuro() ? 'Claro' : 'Oscuro' }}
+      </button>
+    </div>
+  </nav>
+
+  <section class="shell__contenido">
+    <router-outlet></router-outlet>
+  </section>
+</main>

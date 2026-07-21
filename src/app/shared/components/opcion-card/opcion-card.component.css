@@ -1,0 +1,94 @@
+.opcion-card {
+  min-height: 8.25rem;
+  display: grid;
+  grid-template-columns: 6.75rem minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid var(--app-border);
+  border-radius: 0.9rem;
+  background: var(--app-surface);
+  color: var(--app-text);
+  box-shadow: var(--app-shadow);
+  text-decoration: none;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.opcion-card:hover,
+.opcion-card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--app-green);
+  outline: none;
+}
+
+.opcion-card__icono {
+  display: grid;
+  place-items: center;
+  background: var(--app-green);
+  color: #fff;
+}
+
+.opcion-card__icono::before {
+  content: "⚙";
+  font-size: 2.7rem;
+  color: #fff;
+}
+
+.opcion-card__icono[data-icono='football']::before {
+  content: "●";
+}
+
+.opcion-card__icono[data-icono='check']::before {
+  content: "✓";
+}
+
+.opcion-card__icono[data-icono='wallet']::before {
+  content: "$";
+}
+
+.opcion-card__icono[data-icono='search']::before {
+  content: "⌕";
+}
+
+.opcion-card__icono[data-icono='password']::before {
+  content: "●●";
+  font-size: 1.6rem;
+  letter-spacing: 0.1rem;
+}
+
+.opcion-card__icono[data-icono='device']::before {
+  content: "▣";
+}
+
+.opcion-card__texto {
+  display: grid;
+  align-content: center;
+  gap: 0.25rem;
+  padding: 1rem;
+}
+
+.opcion-card__texto small {
+  width: max-content;
+  max-width: 100%;
+  padding: 0.18rem 0.7rem;
+  border-radius: 999px;
+  background: var(--app-green-soft);
+  color: var(--app-green-dark);
+  font-size: 0.72rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.opcion-card__texto strong {
+  font-size: 1.35rem;
+  line-height: 1.05;
+}
+
+.opcion-card__texto span {
+  color: var(--app-muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 560px) {
+  .opcion-card {
+    grid-template-columns: 5.2rem minmax(0, 1fr);
+  }
+}

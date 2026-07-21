@@ -1,0 +1,10 @@
+<section class="inicio-servicios">
+  <header>
+    <span>Servicios y compras</span>
+    <h1>Únete a la pasión del fútbol</h1>
+    <p>Opciones comerciales de Entel TV organizadas en tarjetas para mantener el flujo simple y escalable.</p>
+  </header>
+  <div class="inicio-servicios__grid">
+    <app-opcion-card *ngFor="let opcion of opciones" [opcion]="opcion"></app-opcion-card>
+  </div>
+</section>

@@ -1,0 +1,77 @@
+@import '@angular/material/prebuilt-themes/azure-blue.css';
+
+:root {
+  --app-bg: #f3f7f5;
+  --app-surface: #ffffff;
+  --app-surface-strong: #eef3f0;
+  --app-border: #c8e4d3;
+  --app-text: #1f2933;
+  --app-muted: #617269;
+  --app-green: #009b3a;
+  --app-green-dark: #007c2f;
+  --app-green-soft: #e3f6ea;
+  --app-purple: #332187;
+  --app-gray: #8d8d8d;
+  --app-shadow: 0 1rem 2rem rgba(0, 93, 44, 0.08);
+  font-family: 'Source Sans Pro', Arial, sans-serif;
+}
+
+html[data-theme='dark'] {
+  --app-bg: #07130d;
+  --app-surface: #0f1f16;
+  --app-surface-strong: #152c1f;
+  --app-border: rgba(130, 214, 163, 0.24);
+  --app-text: #f6fff8;
+  --app-muted: #a6c3ae;
+  --app-green: #10b957;
+  --app-green-dark: #07853d;
+  --app-green-soft: rgba(16, 185, 87, 0.16);
+  --app-gray: #65706a;
+  --app-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--app-text);
+  font-family: 'Source Sans Pro', Arial, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+.mat-mdc-form-field {
+  width: 100%;
+}
+
+.mdc-text-field--outlined {
+  --mdc-outlined-text-field-outline-color: var(--app-green);
+  --mdc-outlined-text-field-focus-outline-color: var(--app-green);
+  --mdc-outlined-text-field-label-text-color: var(--app-text);
+  --mdc-outlined-text-field-input-text-color: var(--app-text);
+  background: var(--app-surface);
+}
+
+.mat-mdc-radio-button {
+  --mdc-radio-selected-icon-color: var(--app-green);
+  --mdc-radio-selected-focus-icon-color: var(--app-green);
+  --mdc-radio-selected-hover-icon-color: var(--app-green);
+  --mdc-radio-selected-pressed-icon-color: var(--app-green);
+}

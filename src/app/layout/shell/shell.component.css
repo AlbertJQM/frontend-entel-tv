@@ -1,0 +1,69 @@
+.shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(0, 155, 58, 0.14), transparent 26rem),
+    var(--app-bg);
+  color: var(--app-text);
+}
+
+.shell__nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  min-height: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem clamp(1rem, 4vw, 3rem);
+  border-bottom: 1px solid var(--app-border);
+  background: color-mix(in srgb, var(--app-surface) 94%, transparent);
+  backdrop-filter: blur(12px);
+}
+
+.shell__brand {
+  text-decoration: none;
+}
+
+.shell__links {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.shell__links a,
+.shell__links button {
+  min-height: 2.4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 0.95rem;
+  border: 1px solid var(--app-border);
+  border-radius: 999px;
+  background: var(--app-surface);
+  color: var(--app-text);
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.shell__links .is-active {
+  border-color: var(--app-green);
+  color: var(--app-green);
+}
+
+.shell__contenido {
+  padding: clamp(0.85rem, 2vw, 1.5rem);
+}
+
+@media (max-width: 650px) {
+  .shell__nav {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .shell__links {
+    overflow-x: auto;
+    padding-bottom: 0.15rem;
+  }
+}

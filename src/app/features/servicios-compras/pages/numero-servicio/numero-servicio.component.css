@@ -1,0 +1,39 @@
+.numero {
+  display: grid;
+  gap: 1.2rem;
+  width: min(100%, 52rem);
+  margin: 3.8rem auto 0;
+}
+
+.numero__required {
+  margin: 0;
+  font-weight: 800;
+}
+
+.numero__grid,
+.numero__medio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 0.35fr);
+  gap: 1rem;
+}
+
+.numero__medio {
+  grid-template-columns: minmax(14rem, 0.5fr) minmax(0, 1fr);
+  align-items: center;
+}
+
+.numero__medio strong {
+  grid-column: 1 / -1;
+}
+
+.numero__medio mat-radio-group {
+  display: grid;
+  gap: 0.8rem;
+}
+
+@media (max-width: 720px) {
+  .numero__grid,
+  .numero__medio {
+    grid-template-columns: 1fr;
+  }
+}

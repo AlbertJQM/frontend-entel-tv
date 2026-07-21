@@ -1,0 +1,11 @@
+<app-layout-operacion [config]="config">
+  <form class="vigencia" [formGroup]="form">
+    <h1>Ingresa uno de los siguientes datos</h1>
+    <mat-form-field appearance="outline">
+      <mat-label>Instancia, Android o Móvil Entel, usuario</mat-label>
+      <input matInput formControlName="instancia" />
+    </mat-form-field>
+    <app-captcha-placeholder (cambio)="form.controls.captcha.setValue($event)"></app-captcha-placeholder>
+    <app-acciones-formulario textoPrincipal="Consultar" [deshabilitado]="form.invalid" (principal)="consultar()" (cancelar)="cancelar()"></app-acciones-formulario>
+  </form>
+</app-layout-operacion>

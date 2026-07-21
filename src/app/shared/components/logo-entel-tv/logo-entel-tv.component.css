@@ -1,0 +1,45 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.logo__marca {
+  width: 3rem;
+  height: 3rem;
+  display: inline-grid;
+  place-items: center;
+  border-radius: 0.45rem;
+  background: var(--app-green);
+  color: #fff;
+  font-size: 1.55rem;
+  font-weight: 900;
+}
+
+.logo__texto strong,
+.logo__texto small {
+  display: block;
+  line-height: 0.9;
+}
+
+.logo__texto strong {
+  color: var(--app-text);
+  font-size: 2.15rem;
+  font-weight: 900;
+}
+
+.logo__texto small {
+  color: var(--app-green);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.logo--compacto .logo__marca {
+  width: 2.25rem;
+  height: 2.25rem;
+  font-size: 1.1rem;
+}
+
+.logo--compacto .logo__texto strong {
+  font-size: 1.35rem;
+}

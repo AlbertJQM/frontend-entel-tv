@@ -1,0 +1,19 @@
+<section class="inicio-autogestion">
+  <aside class="inicio-autogestion__hero">
+    <span class="inicio-autogestion__icono">⚙</span>
+    <h1>Autogestiona tu cuenta</h1>
+    <p>Administra accesos, licencias y dispositivos de Entel TV Smart desde una pantalla simple y rápida.</p>
+  </aside>
+
+  <div class="inicio-autogestion__contenido">
+    <header>
+      <span>Prioridad operativa</span>
+      <h2>Autogestión Entel TV</h2>
+      <p>Selecciona la operación que deseas realizar. Los servicios reales se conectarán luego sobre esta estructura.</p>
+    </header>
+
+    <div class="inicio-autogestion__grid">
+      <app-opcion-card *ngFor="let opcion of opciones" [opcion]="opcion"></app-opcion-card>
+    </div>
+  </div>
+</section>

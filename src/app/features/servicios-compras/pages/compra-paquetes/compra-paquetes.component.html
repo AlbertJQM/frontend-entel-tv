@@ -1,0 +1,21 @@
+<app-layout-operacion [config]="config">
+  <section class="paquetes">
+    <header>
+      <h1>¡Disfruta los PAQUETES MUNDIAL!</h1>
+      <p>usando tu tarjeta prepago de Bs10 o Bs30</p>
+    </header>
+    <div class="paquetes__grid">
+      <article *ngFor="let paquete of paquetes" class="paquete">
+        <span>{{ paquete.nombre }}</span>
+        <strong>x{{ paquete.dias }}<small>días</small></strong>
+        <div>
+          <b>{{ paquete.canales }}</b>
+          <em>canales</em>
+          <b>{{ paquete.accesos }}</b>
+        </div>
+        <button type="button" (click)="comprar(paquete)">Compra tu paquete</button>
+      </article>
+    </div>
+    <p class="paquetes__nota">*Navegación ilimitada de uso en la App Entel TV Smart, disponible únicamente en el móvil registrado.</p>
+  </section>
+</app-layout-operacion>
